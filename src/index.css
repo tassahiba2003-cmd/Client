@@ -1,0 +1,18 @@
+/* src/index.css */
+
+/* 1. On dit au navigateur de ne pas mettre de marges par défaut */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+/* 2. C'est ICI le secret : on force l'application (root) à prendre toute la largeur */
+#root {
+  width: 100%;
+  max-width: 100%; /* Vite met souvent une limite ici, on l'écrase */
+  margin: 0;
+  padding: 0;
+  text-align: left; /* Vite centre le texte par défaut, on remet à gauche */
+}
